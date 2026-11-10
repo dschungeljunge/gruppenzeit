@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="de-CH">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gruppenzeit · Gruppenarbeit planen</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body>
+<header><div class="shell bar"><span class="brand"><i data-icon="clock"></i>Gruppenzeit</span><span id="viewLabel">Lehrpersonenansicht</span></div></header>
+<main class="shell" id="setup">
+<h1>Gruppenarbeit planen</h1><p class="intro">Wähle die Arbeitszeit. Die fünf Phasen passen sich automatisch an.</p>
+<div class="layout"><section class="card"><div class="cardhead"><i data-icon="timer"></i><h2>Arbeitszeit</h2></div>
+<form id="planner"><label for="minutes">Gesamtdauer in Minuten</label><div class="stepper"><button type="button" id="less" aria-label="Eine Minute weniger">−</button><input id="minutes" type="number" min="1" max="240" step="1" value="30" required><button type="button" id="more" aria-label="Eine Minute mehr">+</button></div>
+<div id="presets" aria-label="Zeitvorgaben"></div><button class="primary" type="submit"><i data-icon="play"></i>Gruppenarbeit starten</button></form></section>
+<section class="plan"><div class="planhead"><h2>Phasenplan</h2><span id="sum"></span></div><ol id="steps"></ol></section></div></main>
+<main class="shell" id="session" hidden><div class="live"><div><div class="hand" id="timerLabel">Verbleibende Arbeitszeit</div><div id="timer" role="timer"></div></div><div aria-live="polite"><div class="hand" id="phaseIndex"></div><h1 id="phaseTitle"></h1><p id="hint"></p></div></div>
+<nav><button id="pause">Pausieren</button><button id="fullscreen">Vollbild</button><button id="back">Zur Planung</button></nav></main>
+<dialog id="confirmEnd"><h2>Gruppenarbeit beenden?</h2><p>Der aktuelle Durchlauf wird beendet.</p><form method="dialog"><button value="cancel">Weiterarbeiten</button><button value="end">Beenden</button></form></dialog>
+</body></html>
