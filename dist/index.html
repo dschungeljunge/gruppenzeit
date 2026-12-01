@@ -8,7 +8,22 @@
 <div class="layout"><section class="card"><div class="cardhead"><i data-icon="timer"></i><h2>Arbeitszeit</h2></div>
 <form id="planner"><label for="minutes">Gesamtdauer in Minuten</label><div class="stepper"><button type="button" id="less" aria-label="Eine Minute weniger">−</button><input id="minutes" type="number" min="1" max="240" step="1" value="30" required><button type="button" id="more" aria-label="Eine Minute mehr">+</button></div>
 <div id="presets" aria-label="Zeitvorgaben"></div><button class="primary" type="submit"><i data-icon="play"></i>Gruppenarbeit starten</button></form></section>
-<section class="plan"><div class="planhead"><h2>Phasenplan</h2><span id="sum"></span></div><ol id="steps"></ol></section></div></main>
+<section class="plan"><div class="planhead"><h2>Phasenplan</h2><span id="sum"></span></div><ol id="steps"></ol></section></div>
+<footer class="teacher-footer">
+<details class="didactic-comment">
+<summary>Für Lehrpersonen: Didaktischer Kommentar</summary>
+<div class="didactic-body">
+<p class="didactic-pitch">Gruppenzeit verbindet einen Timer mit konkreten Arbeitshinweisen. Die App soll Gruppen dabei unterstützen, ihren Auftrag zu klären, Aufgaben aufzuteilen und vor der Abgabe ihr Ergebnis zu prüfen.</p>
+<h2>Für wen und wozu</h2>
+<p>Gruppenzeit ist für Gruppenarbeiten gedacht, bei denen Lernende Unterstützung beim Organisieren ihrer Arbeit brauchen. Die App gliedert die verfügbare Zeit in fünf Phasen: Auftrag verstehen, Rollen verteilen, Ergebnis erarbeiten, Ergebnis prüfen und Abschluss vorbereiten. Zu jeder Phase erscheint ein Handlungshinweis. So sollen auch die Auftragsklärung und das Überprüfen des Ergebnisses einen festen Platz erhalten.</p>
+<h2>So setze ich die App ein</h2>
+<p>Für einen ersten Einsatz empfehle ich einen überschaubaren Gruppenauftrag mit einem klaren Ergebnis. Als Lehrperson stelle ich die Gesamtdauer ein, bespreche den Ablauf und projiziere die Klassenansicht. Während der Arbeit begleite ich die Gruppen und prüfe, ob die vorgegebene Phase zu ihrem tatsächlichen Arbeitsstand passt. Bei Bedarf pausiere ich den Timer. Anschliessend frage ich: «Was habt ihr beim Prüfen eures Ergebnisses verändert und weshalb?»</p>
+<h2>Aus meiner Erprobung</h2>
+<p>An der Kommschau setzte ich Gruppenzeit ein, während die Teilnehmenden Verbesserungsideen für die App entwickelten. Dabei fiel mir auf, dass nur wenige zur Projektion schauten. Ich hatte den Eindruck, dass die Hinweise wenig Einfluss auf ihr Vorgehen hatten. Deshalb würde ich beim nächsten Einsatz die Phasenwechsel ausdrücklich aufgreifen. Ausserdem zeigte sich eine Grenze: Die App gibt einen gemeinsamen Zeitplan vor, erfasst aber nicht den Arbeitsstand der einzelnen Gruppen. Ob die Hinweise zu einer selbstständigeren Arbeitsorganisation beitragen, möchte ich weiter untersuchen.</p>
+</div>
+</details>
+</footer>
+</main>
 <main class="shell" id="session" hidden><div class="live"><div><div class="hand" id="timerLabel">Verbleibende Arbeitszeit</div><div id="timer" role="timer"></div></div><div aria-live="polite"><div class="hand" id="phaseIndex"></div><h1 id="phaseTitle"></h1><p id="hint"></p></div></div>
 <nav><button id="pause">Pausieren</button><button id="fullscreen">Vollbild</button><button id="back">Zur Planung</button></nav></main>
 <dialog id="confirmEnd"><h2>Gruppenarbeit beenden?</h2><p>Der aktuelle Durchlauf wird beendet.</p><form method="dialog"><button value="cancel">Weiterarbeiten</button><button value="end">Beenden</button></form></dialog>
